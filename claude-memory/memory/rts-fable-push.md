@@ -24,3 +24,6 @@ On 2026-11-28 the creator switched the RTS orchestrator seat to Fable to be a cr
 **Why:** the creator trusts the design lead to propose and push; they decide quickly when shown a clear recommendation.
 
 **How to apply:** Fable designs and writes exact specs; Sonnet sessions build and scout (Opus only if a build needs it); each works in its own clone under `~/rts-work/`; QC before the creator's game on :8792 is refreshed. Villagers with names and all V2/V3 work stay parked until V1 ships. Related: [[rts-north-star]], [[rts-token-economy]], [[rts-roadmap]], [[rts-parked-features]].
+
+**The judgment guide** (creator, 2026-11-28: "the way my judgement helps you and the other models I would like you to help the other models"): `HOW_WE_DECIDE.md` in the RTS repo, beside `HOW_WE_BUILD.md`. It holds the creator's taste in their words, the five tests, patterns and traps, how to spec, tune and run sessions, what V1 is, and open questions with a lean. Every RTS session reads it first; add lessons to it.
+**The creator's target** (same day): all V1 changes in across this usage window and the next.
