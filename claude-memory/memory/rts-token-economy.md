@@ -25,3 +25,11 @@ Current orchestrator state: `/Users/dpuser/Documents/Claude/Games/.claude/worktr
 
 **Fable push (creator, 2026-11-28):** the creator switched the RTS orchestrator seat to Fable, for ideation and then implementation, so Fable does the heavy thinking and uses most of their usage. Sonnet for routine sessions still stands: "sonnet for routine sessions is fine! i just don't want like 50 opus sessions to eat all my usage." Never fan out a swarm of big-model sessions. The brief is FABLE_BRIEF.md in the question-thread worktree.
 The creator added the same day: "you can use opus devs too if you need, but pref sonnet so that we are economical with usage." So Sonnet is the default for build and scout sessions, and Opus is for a build that really needs it.
+
+**Measured on 2026-11-28 (the creator's numbers):** 13 sessions at once (4 Fable builders, 2 Fable reviewers, 7 Sonnet) used about 35% of a 5-hour window in about 15 minutes and hit the limit, stopping every session mid-work. The creator called that "11/10" and asked for "6 or 7 out of 10" for the rest of that window, then "4 or 5" after the next reset: "it is maximum effectiveness time… get the most out of these 5 hours… make sure my fable usage goes to good projects."
+**How to apply:**
+- At most three or four sessions at a time; start the next wave when one lands.
+- Fable is for the orchestrator's own design and review, and at most one small Fable helper (a design critic). Builders are Sonnet with exact specs, including the taste-heavy builds: the orchestrator reviews their tuning.
+- Resume a stopped session with a message (it keeps its context and its clone) rather than starting a fresh one.
+- Finish and ship what is nearly done before starting anything new, and get a playable build to the creator early.
+- Have sessions commit and push after every step, so a limit never strands work.
