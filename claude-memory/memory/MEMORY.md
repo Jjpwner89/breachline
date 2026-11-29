@@ -37,3 +37,4 @@
 - [Batch, then check](rts-batch-then-check.md) — build the whole piece, check once, then revise; never check after every small step (2026-11-28)
 - [Use all the usage](rts-use-all-the-usage.md) — paid extra usage is on purpose; never add a guard that stops sessions at the limit (2026-11-28)
 - [Keep working after an interrupt](rts-keep-working-after-an-interrupt.md) — a check-in is not a stop; hold only the exact thing declined (2026-11-28)
+- [Scenarios for the creator](rts-scenarios-for-the-creator.md) — where feel is the question, prepare a short scenario they can play and judge; only when not much harder (2026-11-28)
