@@ -27,3 +27,9 @@ The creator's plan, 2026-11-22:
 - Design V1 systems (characters, relationships, unit tiers) so V2 and V3 can extend them rather than replace them.
 
 Related: [[rts-north-star]], [[rts-project]].
+
+**V2 and V3 were designed with the creator on 2026-11-28.** The decisions are in `V2_V3_DESIGN.md` and the plan for building them in `V2_V3_BUILD_PLAN.md`, both in the RTS repo; they replace the sketch above where they differ. In short:
+- V2: one character record; families of about six with fast-growing children and slow ageing; opinions with three ties; passive presence only in battle; the lord can die rarely (last of his unit to fall; capture and ransom are usual) and an heir carries on with no automatic rebellion; a light lord's sheet (command, stewardship, diplomacy, prowess); the lord's presence is a bonus, never required; no magic.
+- V3: wyrdstone (only to build the Academy and make mages); mages are single named units from Duke, about 10 in a great city and 30 at the limit; a basic bolt plus active spells (the game's only active abilities), autocast with group casting; Cleric at the Cathedral, Wizard at the Observatory, Sorcerer at the Conclave; spell upgrades come from use, one of Potent, Wide or Swift; the campaign ends in Norrhold's homeland (war camps, jarldoms, the Winter Throne; jarls can't be turned; a plain victory).
+- Opus and Sonnet build it after V1 is declared done, one spec at a time.
+
