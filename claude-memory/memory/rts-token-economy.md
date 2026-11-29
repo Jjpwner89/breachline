@@ -33,3 +33,6 @@ The creator added the same day: "you can use opus devs too if you need, but pref
 - Resume a stopped session with a message (it keeps its context and its clone) rather than starting a fresh one.
 - Finish and ship what is nearly done before starting anything new, and get a playable build to the creator early.
 - Have sessions commit and push after every step, so a limit never strands work.
+
+**Slightly hotter, a little less checking** (creator, 2026-11-28, on the V2/V3 push): "i would take running slightly hotter and a little less checks as long as you are considering design and user experience. make sure it makes sense and doesn't have some of the nonsensical type decisions that were frustrating me from before." How I apply it (my reading): four or five sessions at a time instead of three or four; one played QC pass per version or per big piece, not per spec; but the orchestrator reads every spec before it is built and every builder's "choices where the spec was silent" list after, and overrules anything a player would find senseless (the old examples: cities without walls, a levy that ignored the keep's stores, arrows counted as arms). The 13-sessions-at-once limit burn still stands as too hot.
+
