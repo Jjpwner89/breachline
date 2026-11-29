@@ -35,3 +35,4 @@
 - [RTS parked features](rts-parked-features.md) — set-aside ideas go in RTS/PARKED_FEATURES.md for review after playtests; never build without the go
 - [RTS Fable push](rts-fable-push.md) — what the creator approved on 2026-11-28, the evidence, and where specs and reports live
 - [Batch, then check](rts-batch-then-check.md) — build the whole piece, check once, then revise; never check after every small step (2026-11-28)
+- [Use all the usage](rts-use-all-the-usage.md) — paid extra usage is on purpose; never add a guard that stops sessions at the limit (2026-11-28)
