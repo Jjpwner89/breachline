@@ -18,6 +18,9 @@ On 2026-11-30 the creator corrected my draft one-page design for the RTS. The pa
 - **Look target:** Crusader Kings 3's interface (clean, clear where attention goes, key numbers top right, character bottom left, built of "real things") and Total War's (Rome, Shogun 2). They find ours "kind of flat" and "not very clean".
 - **The name:** "please never reference the name of the game when we're talking about design decisions. I don't actually like the name of the game." Do not justify a design choice from the name "Hearth and Host", and do not treat the name as settled.
 
+- **Feature freeze (creator, 2026-11-30):** "I'm calling a feature freeze." Nothing new is built; the work is finishing what exists (the RTS repo's `KNOWN_ISSUES.md`). They also said yes to: treating the houses' growth as a curve to hit ("a high priority once I play next", from their run log), more ceremony when a goal is hit, and interface mock-ups before building ("should be kind of standard"). They will not watch someone else play. An early goal should tell the player to kit out ten spearmen before the second raid.
+- **Art exists:** Codex made 11 lord portraits and 54 family portraits, in the game. Only common-born people (captains, mages, sellswords) show initials. Check `assets/art` before saying art is missing.
+
 **Why:** the creator wants design driven by the loop and the feeling, stated explicitly, after the 2026-11-30 audit ([[game-build-playbook]]).
 
 **How to apply:** test any proposed feature or balance change against the loop and the three pillars in ONE_PAGE.md. Related: [[rts-north-star]], [[rts-roadmap]], [[rts-keep-it-simple-and-tense]].
