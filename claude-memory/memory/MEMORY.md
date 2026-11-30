@@ -38,3 +38,4 @@
 - [Use all the usage](rts-use-all-the-usage.md) — paid extra usage is on purpose; never add a guard that stops sessions at the limit (2026-11-28)
 - [Keep working after an interrupt](rts-keep-working-after-an-interrupt.md) — a check-in is not a stop; hold only the exact thing declined (2026-11-28)
 - [Scenarios for the creator](rts-scenarios-for-the-creator.md) — where feel is the question, prepare a short scenario they can play and judge; only when not much harder (2026-11-28)
+- [Game build playbook](game-build-playbook.md) — after the 2026-11-30 audit: play before specs, headless text tests, one main session, one page first; read GAME_BUILD_PLAYBOOK.md
