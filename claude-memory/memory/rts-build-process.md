@@ -20,3 +20,5 @@ On 2026-11-20 the creator adopted `RTS/HOW_WE_BUILD.md` and `RTS/GENRE_BASICS.md
 - Proactively check new work against the genre basics players expect (animation, feedback, construction stages, tooltips) and raise gaps unasked.
 
 Related: [[rts-project]], [[rts-questions-thread]].
+
+**The gate (2026-11-30):** before every push to the RTS, run `python3 tools/headless/run.py gate` (about a minute; `--full` adds checks()). Each clone turns on the hook once with `git config core.hooksPath tools/hooks`. Ask the rules in text first (`tools/headless` for battles and short campaigns, `tools/housesim` for the houses' books); screenshots are for looks. See HOW_WE_BUILD.md section 10 and [[game-build-playbook]].
