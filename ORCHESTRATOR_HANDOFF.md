@@ -35,3 +35,9 @@ The long handoff (223 items, about 35,000 words) is in `archive/ORCHESTRATOR_HAN
 1. A mock-up of the campaign screen for them to react to.
 2. Feature-exploration quests: prepared saves with a short chain of goals that walks one feature (their examples: win round a dangerous vassal who dislikes you; from a lode of wyrdstone to the Academy to a first mage to a schooled one).
 3. After their next playthrough: their run log against the houses' curve.
+
+## Interface refresh, where it stands (2026-11-30, evening)
+
+- Fifteen screens are approved to build; twelve more are on the mock-up page under "To decide" and wait for the creator (RTS main 9269b89; `KNOWN_ISSUES.md` section D has both lists). The creator's page is `http://localhost:8792/tools/mockups/screens.html` (copied by hand into `~/.rts-serve/site/tools/mockups/`; the game served there is still 6b561e3).
+- Two cards wait for the creator to start: task_ddb5a229 (interface part one: shared parts, campaign, village; Sonnet) and task_b6d90449 (the court and two plots). Run them one at a time.
+- Usage at 84% of the week with extra usage off (resets 2026-12-04 22:00Z). The whole refresh will not fit before the reset without extra usage; the creator has been told.
