@@ -23,6 +23,13 @@ The long handoff (223 items, about 35,000 words) is in `archive/ORCHESTRATOR_HAN
 - Never argue a design choice from the game's name.
 - Show a mock-up or a playable piece before building an interface or writing rules at length.
 
+## Since the short handoff was written (2026-11-30, later)
+
+- Opening is 25 villagers, bands base 5 and 9 (main 6b561e3, served). The agreed work list (court tidy and a stick, test settings cut, five feature quests) is in the game repo's `KNOWN_ISSUES.md`.
+- Layout mock-ups: `tools/mockups/screens.html`, served at `http://localhost:8792/tools/mockups/screens.html`; the creator has not picked yet.
+- The game server (preview `rts-latest`) went down when the old sessions were archived and was restarted; check it is up before giving the creator a link.
+- This conversation is very long (over 600,000 tokens); new build work should start in a fresh session with the playbook and `KNOWN_ISSUES.md`.
+
 ## Next, in the creator's order
 
 1. A mock-up of the campaign screen for them to react to.
