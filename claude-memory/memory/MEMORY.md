@@ -41,3 +41,4 @@
 - [Game build playbook](game-build-playbook.md) — after the 2026-11-30 audit: play before specs, headless text tests, one main session, one page first; read GAME_BUILD_PLAYBOOK.md
 - [RTS core loop](rts-core-loop.md) — economy → army → threat → new capability; loss and revenge; FEATURE FREEZE; CK3 and Total War look; never argue from the game's name (2026-11-30)
 - [Start approved work](start-approved-work.md) — once the creator approves a design, start the builds at once; cards that wait for a click waste their time away (2026-11-30)
+- [No invented caps](rts-no-invented-caps.md) — fix the rule that caused it, never add a cooldown or cap unasked; opening = two scripted raids, then sandbox (2026-11-30)
