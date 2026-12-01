@@ -1,6 +1,6 @@
 ---
 name: rts-roadmap
-description: "RTS version plan (creator, 2026-11-22) — V1 ships online for family; V2 \"Heroes\" puts your character on the map; V3 \"Heroes and Magic\" adds a late-game university and mages; the game is named Hearth and Host"
+description: "RTS version plan; V2 and V3 are already built (as of 2026-12-01), only finishing and release remain (creator, 2026-11-22) — V1 ships online for family; V2 \"Heroes\" puts your character on the map; V3 \"Heroes and Magic\" adds a late-game university and mages; the game is named Hearth and Host"
 metadata:
   node_type: memory
   type: project
@@ -18,6 +18,8 @@ The creator's plan, 2026-11-22:
 - **V3, "Heroes and Magic":** a tier beyond knights. A late-game university or mage academy that needs a real city to build, and lots of gold, maybe a new resource. It trains mages as hard-won super-troops.
   - It answers Norhold's huge armies, which may bring frost giants.
   - The setting grows more magical as you grow stronger, opening up Warhammer and Total War-style fantasy.
+
+**Status (checked 2026-12-01): V2 and V3 are BUILT**, including the V3-7 honours tree (commits 5ef0e27..4912280), court, succession, mages and the Norrhold homeland. What remains is finishing and releasing the whole game: playtest fixes, balance, an unseen-screens pass, then the creator's "V1 done" to publish. Nothing past V3 is planned without their go.
 
 **Why:** knights are the top of the ladder today; each version adds a rung above.
 

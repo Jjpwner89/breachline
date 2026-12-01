@@ -30,7 +30,7 @@
 - [RTS token economy](rts-token-economy.md) — Pro plan: Sonnet for routine sessions, restart bloated ones fresh, message at batch end; orchestrator handoff path inside
 - [No Codex for RTS 3D](rts-no-codex-3d.md) — 3D models and clips come from CC0 assets or our own bakes and code; Codex is 2D only (2026-11-21)
 - [RTS simple and tense](rts-keep-it-simple-and-tense.md) — new controls dead simple (Priority = one toggle); the economy's balancing act is good tension, never loosen it (2026-11-21)
-- [RTS roadmap](rts-roadmap.md) — V1 ships for family, V2 "Heroes" (your character on the map), V3 "Heroes and Magic" (university, mages); working name Hearth and Host, which the creator dislikes (2026-11-30)
+- [RTS roadmap](rts-roadmap.md) — V1, V2 "Heroes" and V3 "Heroes and Magic" are all BUILT (checked 2026-12-01); only finishing, balance and release remain; working name Hearth and Host, which the creator dislikes
 - [Saves may break until V1](rts-saves-may-break-until-v1.md) — RTS save formats may change freely until V1 is declared done; no migrations needed yet (2026-11-23)
 - [RTS parked features](rts-parked-features.md) — set-aside ideas go in RTS/PARKED_FEATURES.md for review after playtests; never build without the go
 - [RTS Fable push](rts-fable-push.md) — what the creator approved on 2026-11-28, the evidence, and where specs and reports live
