@@ -43,3 +43,4 @@
 - [Start approved work](start-approved-work.md) — once the creator approves a design, start the builds at once; cards that wait for a click waste their time away (2026-11-30)
 - [No invented caps](rts-no-invented-caps.md) — fix the rule that caused it, never add a cooldown or cap unasked; opening = two scripted raids, then sandbox (2026-11-30)
 - [American English](american-english.md) — write to the creator with American spelling (honors, armor, meters); game text unchanged unless asked (2026-12-01)
+- [Codex interlude](rts-codex-interlude.md) — Codex works the RTS from 2026-12-01 to the reset via AGENTS.md; read git log since 573bbe4 before resuming
