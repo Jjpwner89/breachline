@@ -1,6 +1,6 @@
 ---
 name: rts-project
-description: "The user's RTS/grand-strategy game lives in Games/RTS as its own git repo (github Jjpwner89/RTS), separate from Breachline; read its DESIGN_NOTES.md first"
+description: "Everything for the RTS (Hearth) lives in Games/Hearth since 2026-12-12: game/ is the repo (github Jjpwner89/RTS), play/ what the creator plays, labs/, archive/; read Hearth/README.md and game/DESIGN_NOTES.md first"
 metadata:
   node_type: memory
   type: project
@@ -8,13 +8,17 @@ metadata:
   modified: 2026-11-18T20:04:26.021Z
 ---
 
-Started 2026-11-18. The RTS is a separate git repo at `/Users/dpuser/Documents/Claude/Games/RTS`, with remote `https://github.com/Jjpwner89/RTS.git`. Breachline's repo ignores it through `.git/info/exclude` (`/RTS/`). Goals, decisions and open questions live in `RTS/DESIGN_NOTES.md`, so read that first and edit it, not memory, when decisions change.
+Started 2026-11-18. Since 2026-12-12 everything for this game sits in one folder, `/Users/dpuser/Documents/Claude/Games/Hearth/`, mapped by its `README.md`. The creator asked for this ("get everything for hearth into one folder... how am i supposed to navigate it"):
+- `Hearth/game`: the git repo (remote `https://github.com/Jjpwner89/RTS`, branch `main`). Goals and decisions live in its `DESIGN_NOTES.md`, so read that first and edit it, not memory.
+- `Hearth/play/site`: what the creator plays at :8792 (`~/.rts-serve` is now a link to `Hearth/play`). Python serves it fine from Documents (checked 2026-12-12).
+- `Hearth/labs`: Codex's economy labs.
+- `Hearth/archive`: `old-checkout-nov20` (the old `Games/RTS`, with uncommitted art and the git data for Codex's branch folders), `codex-branches/`, `codex-studies/`.
 
-**Why:** the user wants their own game in the Total War / Crusader Kings / Stellaris vein (real time, rising from lord to emperor, combat at every scale) kept apart from Breachline. A simpler War of Dots–style strategy game is a parallel side project; the deeper game takes precedence.
+**Why:** the user wants their own game in the Total War / Crusader Kings / Stellaris vein, kept apart from Breachline, and wants to find its files themselves. Earlier sessions scattered it over `Games/RTS`, `Games/RTS-*`, `Games/hearth-*`, `~/.rts-serve` and `~/rts-work` (92 GB of clones, which the creator deleted on 2026-12-12).
 
 **How to apply:**
-- Worktree sessions of the Breachline repo can't write into `Games/RTS` (a hook blocks the main checkout). Work in a nested clone inside the worktree and push to GitHub from it (rebase on origin/main first).
-- Never pull, merge or commit in `Games/RTS` itself (creator's rule, 2026-11-20): it diverged from GitHub with Codex's unpushed animation commits and uncommitted art files from Codex working there.
-- Python can't serve files from Documents (macOS privacy), so preview from an rsync copy in the scratchpad, like Breachline.
-- The saved GitHub token covers the RTS repo (granted 2026-11-18): push from your own clone with `GIT_TERMINAL_PROMPT=0 git push origin HEAD:main`.
+- Never create folders for this game outside `Hearth/`. Session clones go in `Hearth/work/<name>`, and you delete them when the work is pushed.
+- Worktree sessions of the Breachline repo can't use Write or Edit under `Games/` (a hook guards the base checkout). Use the shell for files in `Hearth/`, or start RTS sessions with `Hearth/game` as their folder.
+- Never pull, merge or commit in `Hearth/archive/old-checkout-nov20` (the creator's rule from 2026-11-20 for the old `Games/RTS`).
+- GitHub sign-in on this Mac stopped working on 2026-12-12 (keychain token rejected). Pushes fail until the creator signs in again.
 - The setting may become Breachline's world; the user will decide later. See [[breachline-project]].

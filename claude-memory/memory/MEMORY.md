@@ -19,7 +19,7 @@
 - [Prefer buffs](prefer-buffs.md) — make cards stronger rather than weaker; judge theme-deck pull too; Sun and cinder meant to be strong
 - [Claude playtests](claude-playtests-for-spells.md) — test cards swapped into starters at the same cost, redraw under 2 lands, ask about deck, out-of-band cards and frustrations; record in PLAYTESTS.md
 - [Memory backup in the repo](memory-backup-in-repo.md) — claude-memory/ holds this memory and the restore guide; run its sync.sh after memory changes
-- [RTS project](rts-project.md) — the RTS lives in Games/RTS as its own repo (github RTS); read its DESIGN_NOTES.md first
+- [RTS project](rts-project.md) — everything for Hearth is in Games/Hearth (game/, play/, labs/, archive/) since 2026-12-12; never scatter folders outside it
 - [RTS art preferences](rts-art-preferences.md) — complete finished models over kits; Quaternius Fantasy RTS liked; scan broad first
 - [RTS art picks](rts-building-picks.md) — soldiers = Quaternius people + fitted armour; Fantasy RTS buildings; town centre and Wonder castles separate; economy RTS + Village; random house style
 - [RTS roles](rts-questions-thread.md) — question thread is now the orchestrator (vision, final check, creator); this session runs dev and hands batches to rts-qc; log tradeoffs there, keep building
@@ -44,3 +44,4 @@
 - [No invented caps](rts-no-invented-caps.md) — fix the rule that caused it, never add a cooldown or cap unasked; opening = two scripted raids, then sandbox (2026-11-30)
 - [American English](american-english.md) — write to the creator with American spelling (honors, armor, meters); game text unchanged unless asked (2026-12-01)
 - [Codex interlude](rts-codex-interlude.md) — Codex works the RTS from 2026-12-01 to the reset via AGENTS.md; read git log since 573bbe4 before resuming
+- [Sci-fi RTS](scifi-rts-project.md) — new squad RTS in Games/sci-fi rts (own repo, push from a worktree clone); engine is Godot (2026-12-12); read its CLAUDE.md and ONE_PAGE.md first
