@@ -10,7 +10,7 @@ metadata:
 
 Started 2026-11-18. Since 2026-12-12 everything for this game sits in one folder, `/Users/dpuser/Documents/Claude/Games/Hearth/`, mapped by its `README.md`. The creator asked for this ("get everything for hearth into one folder... how am i supposed to navigate it"):
 - `Hearth/game`: the git repo (remote `https://github.com/Jjpwner89/RTS`, branch `main`). Goals and decisions live in its `DESIGN_NOTES.md`, so read that first and edit it, not memory.
-- `Hearth/play/site`: what the creator plays at :8792 (`~/.rts-serve` is now a link to `Hearth/play`). Python serves it fine from Documents (checked 2026-12-12).
+- `Hearth/play/site`: what the creator plays at :8792 (`Hearth/play` is a link to the real folder, `~/.rts-serve`). Never move the real files into Documents: the app's preview server is blocked there by macOS even though a Bash test passes (it broke the game on 2026-12-14).
 - `Hearth/labs`: Codex's economy labs.
 - `Hearth/archive`: `old-checkout-nov20` (the old `Games/RTS`, with uncommitted art and the git data for Codex's branch folders), `codex-branches/`, `codex-studies/`.
 

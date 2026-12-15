@@ -44,4 +44,8 @@
 - [No invented caps](rts-no-invented-caps.md) — fix the rule that caused it, never add a cooldown or cap unasked; opening = two scripted raids, then sandbox (2026-11-30)
 - [American English](american-english.md) — write to the creator with American spelling (honors, armor, meters); game text unchanged unless asked (2026-12-01)
 - [Codex interlude](rts-codex-interlude.md) — Codex works the RTS from 2026-12-01 to the reset via AGENTS.md; read git log since 573bbe4 before resuming
-- [Sci-fi RTS](scifi-rts-project.md) — new squad RTS in Games/sci-fi rts (own repo, push from a worktree clone); engine is Godot (2026-12-12); read its CLAUDE.md and ONE_PAGE.md first
+- [Sci-fi RTS](scifi-rts-project.md) — new squad RTS in Games/sci-fi rts (own repo, push from a worktree clone); engine is Godot (2026-12-12); ChatGPT models unit shapes, we bind them (art/chatgpt_models, 2026-12-14); Codex environment brief ENVIRONMENT.md (2026-12-14); read its CLAUDE.md and ONE_PAGE.md first
+- [Retry before blaming the machine](retry-before-blaming-the-machine.md) — rerun a failed check and try a small case before calling the environment the blocker (2026-12-12)
+- [No test windows](no-test-windows.md) — run Godot checks --headless; windows steal focus from the creator's typing (2026-12-13)
+- [Compact model rebuild](scifi-compact-models.md) — hard-plate kit in compact.py, side-by-side per unit; creator wants form-fitting armor, compact helmets, geometry over rivets (2026-12-14)
+- [Reference pipeline](scifi-reference-pipeline.md) — sci-fi armor built from reference sheets with refshell/refmatch; score and self-check before showing the creator (2026-12-14)
