@@ -20,5 +20,6 @@ Started 2026-11-18. Since 2026-12-12 everything for this game sits in one folder
 - Never create folders for this game outside `Hearth/`. Session clones go in `Hearth/work/<name>`, and you delete them when the work is pushed.
 - Worktree sessions of the Breachline repo can't use Write or Edit under `Games/` (a hook guards the base checkout). Use the shell for files in `Hearth/`, or start RTS sessions with `Hearth/game` as their folder.
 - Never pull, merge or commit in `Hearth/archive/old-checkout-nov20` (the creator's rule from 2026-11-20 for the old `Games/RTS`).
-- GitHub sign-in on this Mac stopped working on 2026-12-12 (keychain token rejected). Pushes fail until the creator signs in again.
+- The version the creator plays (build 80c5a05) is the branch `codex/raider-interception`, not `main`; main lacks its town walls code. Backed up on GitHub 2026-12-14. Settle which is the real line before building on `main`.
+- The game is already online at https://jjpwner89.github.io/RTS/ (branch `gh-pages`, Dec 3, published during the Codex week). It lacks the road interception work. Updating it is publishing, so ask first.
 - The setting may become Breachline's world; the user will decide later. See [[breachline-project]].
